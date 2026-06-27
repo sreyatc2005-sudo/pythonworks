@@ -1,0 +1,9 @@
+distance = 180
+fuel_used = 6
+petrol_price = 110
+milage = distance/fuel_used
+total_cost = fuel_used*petrol_price
+cost_per_km = total_cost/distance
+print("milage=",milage)
+print("total petrol cost=",total_cost)
+print("cost per km=",cost_per_km)

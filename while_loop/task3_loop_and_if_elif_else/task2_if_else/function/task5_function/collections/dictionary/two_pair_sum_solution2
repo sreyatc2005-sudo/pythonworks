@@ -1,0 +1,6 @@
+arr = [2,3,4,5]
+target = 8
+for num in arr: 
+    diff = target - num 
+    if diff in arr and diff!=num:
+        print(diff,num)
